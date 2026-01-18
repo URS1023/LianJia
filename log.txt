@@ -1,0 +1,7 @@
+do_xiaoqu_spider http://bj.lianjia.com/xiaoqu/http://bj.lianjia.com/xiaoqu/changping/ - 需要登录/ - 需要登录
+do_xiaoqu_spider http://bj.lianjia.com/xiaoqu/http://bj.lianjia.com/xiaoqu/shunyi/ - 需要登录/ - 需要登录
+do_xiaoqu_spider http://bj.lianjia.com/xiaoqu/http://bj.lianjia.com/xiaoqu/yizhuangkaifaqu/ - 需要登录/ - 需要登录
+do_xiaoqu_spider http://bj.lianjia.com/xiaoqu/http://bj.lianjia.com/xiaoqu/daxing/ - 需要登录/ - 需要登录
+do_xiaoqu_spider http://bj.lianjia.com/xiaoqu/http://bj.lianjia.com/xiaoqu/chaoyang/ - 需要登录/ - 需要登录
+do_xiaoqu_spider http://bj.lianjia.com/xiaoqu/http://bj.lianjia.com/xiaoqu/changping/ - 需要登录/ - 需要登录
+do_xiaoqu_spider http://bj.lianjia.com/xiaoqu/http://bj.lianjia.com/xiaoqu/shunyi/ - 需要登录/ - 需要登录
